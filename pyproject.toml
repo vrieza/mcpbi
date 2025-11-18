@@ -1,0 +1,23 @@
+[project]
+name = "mcpbi"
+version = "0.1.0"
+description = "FastAPI server that exposes Power BI tabular metadata and DAX diagnostics via MCP-friendly endpoints"
+authors = [{name = "MCPBI Maintainers"}]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "pydantic-settings>=2.2",
+    "python-dotenv>=1.0",
+    "pyadomd>=0.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.5",
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
